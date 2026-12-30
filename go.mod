@@ -3,7 +3,7 @@ module github.com/ctreminiom/go-atlassian/v2
 go 1.23
 
 require (
-	dario.cat/mergo v1.0.2
+	dario.cat/mergo v1.1.0
 	github.com/google/go-querystring v1.2.0
 	github.com/google/uuid v1.6.0
 	github.com/stretchr/testify v1.12.0
